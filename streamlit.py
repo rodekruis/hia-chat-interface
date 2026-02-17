@@ -5,7 +5,7 @@ from streamlit.runtime import get_instance
 from streamlit.runtime.scriptrunner import get_script_run_ctx
 from dotenv import load_dotenv
 
-load_dotenv("../.env")
+load_dotenv(".env")
 
 def _get_session() -> str:
     "Get the current Streamlit session ID, which is used as a thread ID for the chat API."
